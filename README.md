@@ -15,7 +15,7 @@
 
 <p align="center">
 <b><a href="https://github.com/Ubronies/rpsai-releases/releases/latest/download/RPSAI.exe">Скачать RPSAI.exe</a></b><br>
-один файл, 36 МБ · <a href="https://github.com/Ubronies/rpsai-releases/releases/latest">что нового</a>
+один файл, 37 МБ · <a href="https://github.com/Ubronies/rpsai-releases/releases/latest">что нового</a>
 </p>
 
 <p align="center"><img src="images/main.png" alt="Окно программы: слева слои, рядом цветовой круг и кисти, на холсте кот смотрит на луну"></p>
